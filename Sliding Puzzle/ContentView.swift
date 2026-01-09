@@ -11,7 +11,7 @@ struct ContentView: View {
     var body: some View {
         let columns = Array(repeating: GridItem(.flexible()), count: 3)
         LazyVGrid(columns: columns, spacing: 5) {
-            ForEach(0..<9) { index in
+            ForEach(0..<8) { index in
                 ZStack {
                     RoundedRectangle(cornerRadius: 8)
                         .fill(Color.blue)

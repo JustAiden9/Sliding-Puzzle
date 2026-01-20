@@ -21,12 +21,14 @@ struct ContentView: View {
                 ZStack {
                     // The tile number 0 represents the empty space.
                     if tiles[index] != 0 {
-                        RoundedRectangle(cornerRadius: 8)
-                            .fill(Color.blue)
+                        let tileNumber = tiles[index]
+                        let row = (tileNumber - 1) / 3 + 1
+                        let col = (tileNumber - 1) % 3 + 1
+                        let imageName = "row-\(row)-column-\(col)"
+                        Image(imageName)
+                            .resizable()
+                            .aspectRatio(contentMode: .fit)
                             .frame(height: 120)
-                        Text("\(tiles[index])")
-                            .foregroundStyle(.white)
-                            .font(.headline)
                     } else {
                         // Empty space - just a clear rectangle
                         RoundedRectangle(cornerRadius: 8)
@@ -41,6 +43,7 @@ struct ContentView: View {
             }
         }
         .padding()
+        .preferredColorScheme(.dark)
     }
     // This function attempts to move the tapped tile if it is near to the empty space.
     func moveTile(at index: Int) {

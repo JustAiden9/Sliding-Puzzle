@@ -16,7 +16,7 @@ struct MainMenu: View {
                 VStack(spacing: 30) {
                     Spacer()
                     VStack(spacing: 8) {
-                        Text("🧩")
+                        Text("🦆")
                             .font(.system(size: 80))
                         Text("Sliding Puzzle")
                             .font(.system(size: 40, weight: .heavy))

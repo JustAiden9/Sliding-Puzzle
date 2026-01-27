@@ -103,7 +103,6 @@ struct ContentView: View {
             }
         }
     }
-
     // Shuffle tiles until we get a solvable, non-solved configuration.
     func shuffleSolvable() {
         // Keep generating random gens until we find one that is both solvable and not already solved.
@@ -117,7 +116,6 @@ struct ContentView: View {
         // show the valid, randomized configuration to CV.
         tiles = shuffled
     }
-
     // 3x3 puzzle = hard, the configuration is solvable if the card count is even.
     func isSolvable(_ tiles: [Int]) -> Bool {
         // Count how many tile pairs are out of order ignoring the empty tile
@@ -138,7 +136,6 @@ struct ContentView: View {
         // Returning true here means the shuffled tiles can be solved by legal moves.
         return inversions % 2 == 0
     }
-
     // Check if the tiles are in solved order.
     func isSolved() -> Bool {
         // Check for exact match with the canonical solved ordering (1 through 8, then 0 for the empty).

@@ -69,18 +69,12 @@ struct MainMenu: View {
 // Separate view for the instructions to keep things clean
 struct InstructionSheet: View {
     @Binding var isPresented: Bool
-    
     var body: some View {
         VStack(spacing: 25) {
             Text("How to Play")
                 .font(.system(.title, design: .rounded)).bold()
             
             Text("Slide the tiles to rearrange them in the correct order. Use the empty space to move tiles around. Try to solve the puzzle in as few moves as possible!")
-                .font(.body)
-                .multilineTextAlignment(.center)
-                .foregroundColor(.secondary)
-                .padding(.horizontal)
-
             Button {
                 isPresented = false
             } label: {
@@ -91,7 +85,7 @@ struct InstructionSheet: View {
                     .padding()
                     .background(Capsule().fill(Color.blue))
             }
-            .padding(.top)
+      
         }
         .padding(30)
     }

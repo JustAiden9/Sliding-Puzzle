@@ -59,7 +59,6 @@ struct MainMenu: View {
             .sheet(isPresented: $showingInstructions) {
                 InstructionSheet(isPresented: $showingInstructions)
                     .presentationDetents([.medium])
-                    .presentationDragIndicator(.visible)
             }
         }
         .preferredColorScheme(.dark)
